@@ -76,7 +76,7 @@
 ## 💻 LeetCode
 
 <p align="center">
-  <img src="https://leetcode-status.vercel.app/api/card/mohanGokul?theme=dark&font=Nunito&logo=true" />
+  <img src="https://leetcard.jacoblin.cool/mohanGokul?theme=dark&font=Nunito&ext=contest" />
 </p>
 
 ## 🚀 Featured Projects
