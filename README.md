@@ -92,7 +92,7 @@
 
 A role-based ERP application for managing employees, inventory, finance, and administrative operations with RESTful APIs.
 
-🔗 Repository: https://github.com/gokulmohankumar/Finance-ERP
+🔗 Repository: https://github.com/gokulmohankumar/Finance_ERP
 
 ---
 
@@ -101,7 +101,7 @@ A role-based ERP application for managing employees, inventory, finance, and adm
 
 A real-time chat application with JWT authentication, online status, and instant messaging using WebSockets.
 
-🔗 Repository: https://github.com/gokulmohankumar/G-CHAT
+🔗 Repository: https://github.com/gokulmohankumar/ChatApplication_MERN
 
 ---
 
@@ -110,7 +110,7 @@ A real-time chat application with JWT authentication, online status, and instant
 
 A full-stack social networking platform featuring authentication, posts, likes, comments, and user profiles.
 
-🔗 Repository: https://github.com/gokulmohankumar/Social-Media-App
+🔗 Repository: https://github.com/gokulmohankumar/SocialMedia_MERN
 
 ## 📈 Contribution Graph
 
